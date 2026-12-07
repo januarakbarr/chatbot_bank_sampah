@@ -97,8 +97,8 @@ chatbot_bank_sampah/
 Butuh **Python 3.8 sampai 3.10**, karena RASA 3 belum mendukung versi yang lebih baru.
 
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPO.git
-cd NAMA-REPO
+git clone https://github.com/januarakbarr/chatbot_bank_sampah.git
+cd chatbot_bank_sampah
 
 python -3.10 -m venv venv_rasa
 
