@@ -1,0 +1,154 @@
+[
+  {
+    "text": "bagaimana cara mengemas sampah terpilah agar rapi",
+    "intent": "panduan_cara_pilah",
+    "intent_prediction": {
+      "name": "cara_keluar",
+      "confidence": 0.6564520597457886
+    }
+  },
+  {
+    "text": "cara memanfaatkan sampah plastik jadi kerajinan",
+    "intent": "edukasi_pengolahan",
+    "intent_prediction": {
+      "name": "pendaftaran_nasabah",
+      "confidence": 0.7421035170555115
+    }
+  },
+  {
+    "text": "bagaimana cara bikin ecobrick dari bungkus plastik",
+    "intent": "edukasi_pengolahan",
+    "intent_prediction": {
+      "name": "cara_keluar",
+      "confidence": 0.762039840221405
+    }
+  },
+  {
+    "text": "selamat tinggal",
+    "intent": "perpisahan",
+    "intent_prediction": {
+      "name": "sapaan",
+      "confidence": 0.9023188948631287
+    }
+  },
+  {
+    "text": "tutup botol harus dipisah dari botolnya tidak",
+    "intent": "panduan_cara_pilah",
+    "intent_prediction": {
+      "name": "tanya_jenis_sampah",
+      "confidence": 0.8088151812553406
+    }
+  },
+  {
+    "text": "cara memisahkan sampah organik dan anorganik di rumah bagaimana",
+    "intent": "panduan_cara_pilah",
+    "intent_prediction": {
+      "name": "edukasi_pengolahan",
+      "confidence": 0.5980045199394226
+    }
+  },
+  {
+    "text": "minyak jelantah bekas gorengan dibuang ke mana biar tidak mampet",
+    "intent": "edukasi_pengolahan",
+    "intent_prediction": {
+      "name": "cek_kategori_sampah",
+      "confidence": 0.630754292011261
+    }
+  },
+  {
+    "text": "di mana tempat menyetor sampah terpilah",
+    "intent": "lokasi_bank_sampah",
+    "intent_prediction": {
+      "name": "panduan_cara_pilah",
+      "confidence": 0.9114210605621338
+    }
+  },
+  {
+    "text": "sebutkan jenis tempat sampah terpilah",
+    "intent": "jenis_tempat_sampah",
+    "intent_prediction": {
+      "name": "panduan_cara_pilah",
+      "confidence": 0.424247145652771
+    }
+  },
+  {
+    "text": "fitur chatbot ini apa saja",
+    "intent": "bantuan",
+    "intent_prediction": {
+      "name": "cara_keluar",
+      "confidence": 0.9823603630065918
+    }
+  },
+  {
+    "text": "bagaimana cara memilah sampah dari rumah yang benar",
+    "intent": "panduan_cara_pilah",
+    "intent_prediction": {
+      "name": "edukasi_pengolahan",
+      "confidence": 0.8748411536216736
+    }
+  },
+  {
+    "text": "bagaimana cara mengolah sampah organik di rumah",
+    "intent": "edukasi_pengolahan",
+    "intent_prediction": {
+      "name": "panduan_cara_pilah",
+      "confidence": 0.7363361716270447
+    }
+  },
+  {
+    "text": "cara bikin kompos dari daun kering bagaimana",
+    "intent": "edukasi_pengolahan",
+    "intent_prediction": {
+      "name": "pendaftaran_nasabah",
+      "confidence": 0.41198015213012695
+    }
+  },
+  {
+    "text": "uang hasil setor sampah saya sudah masuk belum",
+    "intent": "cek_saldo",
+    "intent_prediction": {
+      "name": "cek_kategori_sampah",
+      "confidence": 0.9695894718170166
+    }
+  },
+  {
+    "text": "menu",
+    "intent": "bantuan",
+    "intent_prediction": {
+      "name": "cara_keluar",
+      "confidence": 0.47001880407333374
+    }
+  },
+  {
+    "text": "cara menyiapkan kertas bekas supaya bisa disetor",
+    "intent": "panduan_cara_pilah",
+    "intent_prediction": {
+      "name": "tanya_jenis_sampah",
+      "confidence": 0.809734582901001
+    }
+  },
+  {
+    "text": "obat kedaluwarsa dibuang ke mana yang benar",
+    "intent": "edukasi_pengolahan",
+    "intent_prediction": {
+      "name": "cek_kategori_sampah",
+      "confidence": 0.8785594701766968
+    }
+  },
+  {
+    "text": "besok bank sampah buka tidak ya",
+    "intent": "jadwal_operasional",
+    "intent_prediction": {
+      "name": "tanya_jenis_sampah",
+      "confidence": 0.9943886399269104
+    }
+  },
+  {
+    "text": "syarat bikin buku tabungan sampah apa saja",
+    "intent": "pendaftaran_nasabah",
+    "intent_prediction": {
+      "name": "cek_saldo",
+      "confidence": 0.6929500699043274
+    }
+  }
+]

@@ -1,0 +1,5 @@
+venv_rasa/
+__pycache__/
+*.pyc
+.rasa/
+log_pertanyaan_gagal.txt

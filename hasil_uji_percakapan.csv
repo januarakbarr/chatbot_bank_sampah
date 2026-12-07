@@ -1,0 +1,110 @@
+No,Kelompok,Pesan,Intent Harapan,Intent Prediksi,Skor,Entity,Jawaban Bot,Hasil
+1,Utama,"Halo min, slmt pagi",sapaan,sapaan,1.00,-,"Halo! Selamat datang di Asisten Virtual Bank Sampah & Pemilah Sampah. Ada yang bisa saya bantu seputar pemilahan sampah atau layanan Bank Sampah? Ketik ""bantuan"" untuk melihat apa saja yang bisa ditanyakan.",Sesuai
+2,Utama,Gmn cara daftar jd nasabah?,pendaftaran_nasabah,pendaftaran_nasabah,1.00,-,"Syarat pendaftaran nasabah baru (Gratis):
+  1. Fotokopi KTP atau Kartu Keluarga (KK).
+  2. Mengisi formulir registrasi di lokasi saat jam operasional.
+  3. Membawa setoran sampah terpilah pertama untuk pembuatan buku tabungan.",Sesuai
+3,Utama,Kresek masuk smph apa ya?,cek_kategori_sampah,cek_kategori_sampah,1.00,kantong plastik,"Barang 'kantong plastik' termasuk kategori sampah Anorganik (Plastik HDPE/LDPE).
+  Saran penanganan: Pastikan plastik bersih dan tidak terkena minyak.
+  Tempat buang: tempat sampah warna Kuning (sampah anorganik). Jika bersih, sebaiknya disetor ke Bank Sampah agar bernilai tabungan.",Sesuai
+4,Utama,brp hrg botol plastik bening sekilo?,harga_sampah,harga_sampah,1.00,botol plastik bening,Perkiraan nilai tukar 'botol plastik bening' saat ini adalah Rp3.000 - Rp3.500 / kg (harga dapat berubah mengikuti kondisi pasar pengepul).,Sesuai
+5,Utama,Bank sampah buka hr apa aja?,jadwal_operasional,jadwal_operasional,1.00,-,Layanan operasional dan penimbangan Bank Sampah buka setiap hari Sabtu pukul 08.00 - 12.00 WIB (Hari Minggu dan libur nasional tutup).,Sesuai
+6,Utama,Alamat bank sampahnya dmn?,lokasi_bank_sampah,lokasi_bank_sampah,1.00,-,Titik kumpul dan penimbangan berlokasi di Balai Warga RW setempat (sebelah Posyandu). Silakan bawa sampah yang sudah dipilah sesuai kategori.,Sesuai
+7,Utama,Minyak jelantah diterima gk di bank sampah?,tanya_jenis_sampah,tanya_jenis_sampah,1.00,minyak jelantah,"Ya, 'minyak jelantah' (Limbah Cair Daur Ulang) dapat disetor ke Bank Sampah dengan perkiraan harga Rp4.000 - Rp5.000 / liter.
+  Persiapan: Saring ampasnya dan simpan dalam botol tertutup.",Sesuai
+8,Utama,Cara buang batre bekas yg aman gimana?,edukasi_pengolahan,edukasi_pengolahan,1.00,baterai bekas,"Panduan pengelolaan limbah rumah tangga berdasarkan jenisnya:
+  - Sampah Organik (sisa sayur/buah): Dapat diolah menjadi kompos atau eco-enzyme.
+  - Minyak Jelantah: Saring dan simpan dalam botol tertutup untuk disetor ke titik pengumpulan.
+  - Limbah B3 (baterai/lampu): Pisahkan dalam wadah khusus dan jangan dicampur dengan sampah biasa.",Sesuai
+9,Utama,Gmn cara bersihin botol plastik sblm disetor?,panduan_cara_pilah,panduan_cara_pilah,1.00,botol plastik,"Berikut panduan menyiapkan sampah sebelum disetor:
+  1. Pastikan sampah dalam keadaan bersih dan kering (bilas sisa makanan/minuman).
+  2. Lepaskan label plastik dan tutup botol jika berbeda jenis bahan.
+  3. Pipihkan botol plastik dan lipat kardus agar hemat ruang penyimpanan.",Sesuai
+10,Utama,Saldo tabungan sy udah masuk blm?,cek_saldo,cek_saldo,1.00,-,"Saldo tabungan sampah dicatat langsung oleh petugas pada buku tabungan nasabah setiap kali penimbangan. Untuk pengecekan digital, silakan tunjukkan Nomor ID Nasabah Anda kepada petugas.",Sesuai
+11,Utama,Kaleng aluminium sekilo dihargai berapa?,harga_sampah,harga_sampah,1.00,kaleng aluminium,Perkiraan nilai tukar 'kaleng aluminium' saat ini adalah Rp10.000 - Rp12.000 / kg (harga dapat berubah mengikuti kondisi pasar pengepul).,Sesuai
+12,Utama,Popok bekas termasuk sampah apa?,cek_kategori_sampah,cek_kategori_sampah,1.00,popok bekas,"Barang 'popok bekas' termasuk kategori sampah Residu.
+  Saran penanganan: Bersihkan kotoran lalu bungkus rapat ke tempat sampah residu.
+  Tempat buang: tempat sampah warna Abu-abu (sampah residu).",Sesuai
+13,Utama,Sisa sayur enaknya diapain?,edukasi_pengolahan,edukasi_pengolahan,1.00,sisa sayuran,"Panduan pengelolaan limbah rumah tangga berdasarkan jenisnya:
+  - Sampah Organik (sisa sayur/buah): Dapat diolah menjadi kompos atau eco-enzyme.
+  - Minyak Jelantah: Saring dan simpan dalam botol tertutup untuk disetor ke titik pengumpulan.
+  - Limbah B3 (baterai/lampu): Pisahkan dalam wadah khusus dan jangan dicampur dengan sampah biasa.",Sesuai
+14,Utama,"Ok makasih min, udah jelas",perpisahan,perpisahan,1.00,-,Terima kasih telah berkontribusi menjaga kebersihan lingkungan! Sampai jumpa di penyetoran sampah berikutnya.,Sesuai
+15,Utama,Kalau botol bekas minyak goreng masuk sampah apa ya?,cek_kategori_sampah,cek_kategori_sampah,1.00,"botol bekas, minyak","Silakan sebutkan nama barang spesifiknya (contoh: botol plastik, kardus, kaleng sarden, atau sisa sayur) agar saya bisa menentukan kategorinya.",Sesuai
+16,Utama,Botol plastik bening masuk sampah apa?,cek_kategori_sampah,cek_kategori_sampah,1.00,botol plastik bening,"Barang 'botol plastik bening' termasuk kategori sampah Anorganik (Plastik PET).
+  Saran penanganan: Lepas label merek, pisahkan tutup, dan pipihkan.
+  Tempat buang: tempat sampah warna Kuning (sampah anorganik). Jika bersih, sebaiknya disetor ke Bank Sampah agar bernilai tabungan.",Sesuai
+17,Utama,Baju bekas masuk sampah apa?,cek_kategori_sampah,cek_kategori_sampah,1.00,baju bekas,"Barang 'baju bekas' termasuk kategori sampah Anorganik (Poliester).
+  Saran penanganan: Kumpulkan pada satu kotak kontainer, plastik atau kardus bekas. Bisa juga disumbangkan atau menjadi lap lantai.
+  Tempat buang: tempat sampah warna Kuning (sampah anorganik).",Sesuai
+18,Utama,Berapa harga kardus?,harga_sampah,harga_sampah,1.00,kardus,Perkiraan nilai tukar 'kardus' saat ini adalah Rp1.500 - Rp2.000 / kg (harga dapat berubah mengikuti kondisi pasar pengepul).,Sesuai
+19,Utama,Styrofoam bisa disetor tidak?,tanya_jenis_sampah,tanya_jenis_sampah,1.00,styrofoam,"Maaf, 'styrofoam' (Anorganik) belum dapat ditampung di Bank Sampah.
+  Saran penanganan: Bersihkan dari sisa makanan lalu buang ke tempat sampah residu.
+  Tempat buang: tempat sampah warna Kuning (sampah anorganik).",Sesuai
+20,Utama,Kapan saya bisa nyetor?,jadwal_operasional,jadwal_operasional,0.97,-,Layanan operasional dan penimbangan Bank Sampah buka setiap hari Sabtu pukul 08.00 - 12.00 WIB (Hari Minggu dan libur nasional tutup).,Sesuai
+21,Utama,Gimana cara nyairin tabungan?,cek_saldo,cek_saldo,0.91,-,"Saldo tabungan sampah dicatat langsung oleh petugas pada buku tabungan nasabah setiap kali penimbangan. Untuk pengecekan digital, silakan tunjukkan Nomor ID Nasabah Anda kepada petugas.",Sesuai
+22,Utama,Harga laptop bekas berapa?,nlu_fallback,harga_sampah,1.00,-,"Daftar perkiraan harga komoditas utama Bank Sampah:
+  - Botol Plastik Bening (PET): Rp3.000 - Rp3.500 / kg
+  - Kardus Bekas Kering: Rp1.500 - Rp2.000 / kg
+  - Kaleng Aluminium: Rp10.000 - Rp12.000 / kg
+  - Kaleng Besi/Sarden: Rp1.800 - Rp2.500 / kg
+  - Botol Kaca Utuh: Rp500 - Rp1.000 / kg",Tidak sesuai
+23,Utama,Siapa presiden Indonesia sekarang?,nlu_fallback,cek_saldo,0.63,-,"Saldo tabungan sampah dicatat langsung oleh petugas pada buku tabungan nasabah setiap kali penimbangan. Untuk pengecekan digital, silakan tunjukkan Nomor ID Nasabah Anda kepada petugas.",Tidak sesuai
+24,Utama,Rekomendasi film bagus dong,nlu_fallback,panduan_cara_pilah,0.67,-,"Berikut panduan menyiapkan sampah sebelum disetor:
+  1. Pastikan sampah dalam keadaan bersih dan kering (bilas sisa makanan/minuman).
+  2. Lepaskan label plastik dan tutup botol jika berbeda jenis bahan.
+  3. Pipihkan botol plastik dan lipat kardus agar hemat ruang penyimpanan.",Tidak sesuai
+25,Tambahan,Jenis-jenis tempat sampah apa aja?,jenis_tempat_sampah,jenis_tempat_sampah,1.00,-,"Tempat sampah terpilah umumnya dibedakan menjadi 5 warna:
+  - Hijau: sampah organik (sisa makanan, sisa sayur, daun kering, ampas kopi).
+  - Kuning: sampah anorganik (botol plastik, gelas plastik, kaleng, botol kaca).
+  - Biru: sampah kertas (kardus, koran, kertas HVS, buku bekas).
+  - Merah: limbah B3 (baterai, lampu, obat kedaluwarsa, barang elektronik).
+  - Abu-abu: sampah residu (popok, tisu, masker, bungkus sachet, styrofoam).
+  *Warna hitam tidak termasuk dalam pembagian ini. Jika menemukan tong hitam, ikuti label yang tertulis pada tong tersebut.
+  *Sampah anorganik dan kertas yang bersih sebaiknya disetor ke Bank Sampah, bukan dibuang.",Sesuai
+26,Tambahan,tong sampah kuning itu buat apa ya,jenis_tempat_sampah,jenis_tempat_sampah,1.00,-,"Tempat sampah terpilah umumnya dibedakan menjadi 5 warna:
+  - Hijau: sampah organik (sisa makanan, sisa sayur, daun kering, ampas kopi).
+  - Kuning: sampah anorganik (botol plastik, gelas plastik, kaleng, botol kaca).
+  - Biru: sampah kertas (kardus, koran, kertas HVS, buku bekas).
+  - Merah: limbah B3 (baterai, lampu, obat kedaluwarsa, barang elektronik).
+  - Abu-abu: sampah residu (popok, tisu, masker, bungkus sachet, styrofoam).
+  *Warna hitam tidak termasuk dalam pembagian ini. Jika menemukan tong hitam, ikuti label yang tertulis pada tong tersebut.
+  *Sampah anorganik dan kertas yang bersih sebaiknya disetor ke Bank Sampah, bukan dibuang.",Sesuai
+27,Tambahan,Tmpt sampah warna merah untuk apa?,jenis_tempat_sampah,jenis_tempat_sampah,1.00,-,"Tempat sampah terpilah umumnya dibedakan menjadi 5 warna:
+  - Hijau: sampah organik (sisa makanan, sisa sayur, daun kering, ampas kopi).
+  - Kuning: sampah anorganik (botol plastik, gelas plastik, kaleng, botol kaca).
+  - Biru: sampah kertas (kardus, koran, kertas HVS, buku bekas).
+  - Merah: limbah B3 (baterai, lampu, obat kedaluwarsa, barang elektronik).
+  - Abu-abu: sampah residu (popok, tisu, masker, bungkus sachet, styrofoam).
+  *Warna hitam tidak termasuk dalam pembagian ini. Jika menemukan tong hitam, ikuti label yang tertulis pada tong tersebut.
+  *Sampah anorganik dan kertas yang bersih sebaiknya disetor ke Bank Sampah, bukan dibuang.",Sesuai
+28,Tambahan,Kardus dibuang ke tong warna apa?,cek_kategori_sampah,cek_kategori_sampah,1.00,kardus,"Barang 'kardus' termasuk kategori sampah Anorganik (Kertas/Karton).
+  Saran penanganan: Pastikan dalam kondisi kering dan dilipat.
+  Tempat buang: tempat sampah warna Biru (sampah kertas). Jika bersih, sebaiknya disetor ke Bank Sampah agar bernilai tabungan.",Sesuai
+29,Tambahan,Batre bekas buang ke tempat sampah yg mana?,cek_kategori_sampah,cek_kategori_sampah,0.94,baterai bekas,"Barang 'baterai bekas' termasuk kategori sampah Limbah B3 Rumah Tangga.
+  Saran penanganan: Simpan di wadah kering khusus B3, jangan dibakar.
+  Tempat buang: tempat sampah warna Merah (limbah B3).",Sesuai
+30,Tambahan,Apa aja yang bisa saya tanyakan?,bantuan,bantuan,1.00,-,"Anda bisa menanyakan hal-hal berikut:
+  1. Kategori dan tempat buang sampah, contoh: ""Kardus masuk sampah apa?""
+  2. Jenis dan warna tempat sampah, contoh: ""Tong sampah kuning untuk apa?""
+  3. Cara memilah dan menyiapkan sampah, contoh: ""Bagaimana cara membersihkan botol plastik?""
+  4. Cara mengolah sampah di rumah, contoh: ""Sisa sayur bisa diolah jadi apa?""
+  5. Sampah yang diterima Bank Sampah, contoh: ""Minyak jelantah bisa disetor tidak?""
+  6. Harga sampah, contoh: ""Berapa harga botol plastik per kilo?""
+  7. Jadwal dan lokasi Bank Sampah, contoh: ""Bank sampah buka hari apa?""
+  8. Pendaftaran nasabah dan saldo tabungan, contoh: ""Bagaimana cara daftar jadi nasabah?""
+Untuk mengakhiri percakapan, ucapkan ""terima kasih"" atau tanyakan ""bagaimana cara keluar"".",Sesuai
+31,Tambahan,kamu bisa apa aja?,bantuan,bantuan,1.00,-,"Anda bisa menanyakan hal-hal berikut:
+  1. Kategori dan tempat buang sampah, contoh: ""Kardus masuk sampah apa?""
+  2. Jenis dan warna tempat sampah, contoh: ""Tong sampah kuning untuk apa?""
+  3. Cara memilah dan menyiapkan sampah, contoh: ""Bagaimana cara membersihkan botol plastik?""
+  4. Cara mengolah sampah di rumah, contoh: ""Sisa sayur bisa diolah jadi apa?""
+  5. Sampah yang diterima Bank Sampah, contoh: ""Minyak jelantah bisa disetor tidak?""
+  6. Harga sampah, contoh: ""Berapa harga botol plastik per kilo?""
+  7. Jadwal dan lokasi Bank Sampah, contoh: ""Bank sampah buka hari apa?""
+  8. Pendaftaran nasabah dan saldo tabungan, contoh: ""Bagaimana cara daftar jadi nasabah?""
+Untuk mengakhiri percakapan, ucapkan ""terima kasih"" atau tanyakan ""bagaimana cara keluar"".",Sesuai
+32,Tambahan,Bagaimana cara saya keluar?,cara_keluar,cara_keluar,1.00,-,"Untuk mengakhiri percakapan, cukup ucapkan ""terima kasih"" atau ""dadah"".
+Jika Anda memakai terminal (rasa shell), ketik /stop atau tekan Ctrl+C untuk keluar dari program.",Sesuai
+33,Tambahan,gmn cara mengakhiri pembicaraan ini,cara_keluar,cara_keluar,0.99,-,"Untuk mengakhiri percakapan, cukup ucapkan ""terima kasih"" atau ""dadah"".
+Jika Anda memakai terminal (rasa shell), ketik /stop atau tekan Ctrl+C untuk keluar dari program.",Sesuai

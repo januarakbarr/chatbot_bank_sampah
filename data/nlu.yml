@@ -1,0 +1,322 @@
+version: "3.1"
+
+nlu:
+  - intent: sapaan
+    examples: |
+      - halo
+      - halo admin
+      - hai bot
+      - selamat pagi
+      - selamat siang
+      - selamat sore
+      - assalamualaikum
+      - permisi mau tanya
+      - hai kak
+      - halo kak mau tanya
+      - selamat malam
+      - assalamualaikum kak
+      - permisi kak
+      - hai admin bank sampah
+      - pagi admin
+      - halo ada orang
+
+  - intent: perpisahan
+    examples: |
+      - terima kasih
+      - terima kasih banyak infonya
+      - oke siap terima kasih
+      - sampai jumpa
+      - dadah
+      - cukup sekian infonya
+      - terima kasih ya kak
+      - oke terima kasih admin
+      - sampai jumpa lagi
+      - sampai ketemu lagi
+      - oke sudah jelas terima kasih
+      - selamat tinggal
+      - terima kasih ya kak infonya sangat membantu
+      - oke sudah cukup terima kasih
+
+  - intent: cek_kategori_sampah
+    examples: |
+      - [kardus mi instan](objek_sampah) masuk sampah apa
+      - kalau [kaleng sarden](objek_sampah) termasuk kategori sampah apa ya
+      - sampah [kaleng bekas](objek_sampah) buang di mana
+      - [botol kaca](objek_sampah) kecap masuk jenis sampah anorganik ya
+      - [sisa nasi](objek_sampah) dan sayuran masuk sampah organik bukan
+      - [baterai bekas](objek_sampah) termasuk limbah b3 atau bukan
+      - [bungkus kopi sachet](objek_sampah) masuk kategori sampah apa
+      - apakah [popok bekas](objek_sampah) termasuk sampah residu
+      - [kantong plastik](objek_sampah) masuk golongan sampah apa
+      - [gelas plastik](objek_sampah) masuk sampah apa
+      - [styrofoam](objek_sampah) termasuk kategori sampah apa
+      - [tisu bekas](objek_sampah) masuk jenis sampah apa
+      - [lampu bekas](objek_sampah) termasuk limbah b3 bukan
+      - [ampas kopi](objek_sampah) masuk sampah organik atau anorganik
+      - [kulit buah](objek_sampah) termasuk sampah apa ya
+      - [pecahan kaca](objek_sampah) masuk kategori sampah apa
+      - [masker bekas](objek_sampah) dibuang ke sampah jenis apa
+      - [kaleng susu](objek_sampah) termasuk sampah anorganik ya
+      - [aki bekas](objek_sampah) masuk limbah apa
+      - [tutup botol](objek_sampah) masuk sampah apa ya
+      - [kertas hvs](objek_sampah) masuk sampah apa
+      - [majalah bekas](objek_sampah) masuk sampah apa
+      - [tetra pak](objek_sampah) masuk sampah apa
+      - [besi bekas](objek_sampah) masuk sampah apa
+      - [kaleng susu](objek_sampah) masuk sampah apa
+      - [obat kedaluwarsa](objek_sampah) masuk sampah apa
+      - [barang elektronik](objek_sampah) masuk sampah apa
+      - [sisa makanan](objek_sampah) masuk sampah apa
+      - [daun kering](objek_sampah) masuk sampah apa
+      - [cangkang telur](objek_sampah) masuk sampah apa
+      - [jerigen plastik](objek_sampah) masuk sampah apa
+      - [ampas kopi](objek_sampah) masuk sampah apa
+      - [bungkus mi instan](objek_sampah) masuk sampah apa
+      - [botol plastik](objek_sampah) dibuang ke tong sampah warna apa
+      - [sisa makanan](objek_sampah) dibuang ke tempat sampah warna apa
+      - [baterai bekas](objek_sampah) masuk tong sampah yang mana
+      - [kertas hvs](objek_sampah) dibuang ke tempat sampah warna apa
+      - [tisu bekas](objek_sampah) buang ke tong sampah apa
+      - [kulit buah](objek_sampah) masuk tempat sampah hijau atau kuning
+      - [minyak jelantah](objek_sampah) termasuk jenis sampah apa
+
+  - intent: panduan_cara_pilah
+    examples: |
+      - bagaimana cara membersihkan [botol plastik](objek_sampah) sebelum disetor
+      - apakah [kardus](objek_sampah) perlu dilipat dulu sebelum dibawa
+      - cara menyiapkan kaleng minuman biar bisa ditampung bagaimana
+      - label merek pada botol air mineral harus dilepas tidak
+      - bagaimana cara memilah sampah dari rumah yang benar
+      - bagaimana cara menyiapkan [kardus](objek_sampah) sebelum disetor
+      - apa saja yang perlu dilakukan sebelum menyetor sampah plastik
+      - [gelas plastik](objek_sampah) harus dicuci dulu tidak sebelum disetor
+      - [tutup botol](objek_sampah) harus dipisah dari botolnya tidak
+      - apakah [botol kaca](objek_sampah) harus dibilas dulu sebelum disetor
+      - bagaimana cara mengemas sampah terpilah agar rapi
+      - cara memisahkan sampah organik dan anorganik di rumah bagaimana
+      - cara menyiapkan kertas bekas supaya bisa disetor
+
+  - intent: edukasi_pengolahan
+    examples: |
+      - [sisa sayuran](objek_sampah) dapur enaknya diapain ya
+      - cara buang [baterai bekas](objek_sampah) yang aman bagaimana
+      - bagaimana cara mengolah sampah organik di rumah
+      - [minyak jelantah](objek_sampah) bekas gorengan dibuang ke mana biar tidak mampet
+      - cara bikin kompos dari [daun kering](objek_sampah) bagaimana
+      - aku mau konsultasi tentang pengolahan sampah nih
+      - mau konsultasi soal pengolahan sampah rumah tangga
+      - bisa konsultasi cara mengolah sampah dapur
+      - [ampas kopi](objek_sampah) enaknya diolah jadi apa
+      - cara membuat eco enzyme dari [kulit buah](objek_sampah) bagaimana
+      - cara memanfaatkan sampah plastik jadi kerajinan
+      - bagaimana cara bikin ecobrick dari bungkus plastik
+      - [sisa makanan](objek_sampah) dapur bisa diolah jadi apa
+      - cara membuang lampu neon bekas yang aman
+      - [obat kedaluwarsa](objek_sampah) dibuang ke mana yang benar
+
+  - intent: tanya_jenis_sampah
+    examples: |
+      - sampah apa saja yang bisa disetor ke bank sampah
+      - jenis sampah apa yang diterima di sini
+      - apakah [minyak jelantah](objek_sampah) diterima di bank sampah
+      - [barang elektronik](objek_sampah) rusak bisa disetor tidak
+      - sampah plastik dan kertas apa saja yang diterima
+      - kalau [bungkus kopi sachet](objek_sampah) bisa disetor tidak
+      - apakah [gelas plastik](objek_sampah) bisa disetor ke bank sampah
+      - [buku bekas](objek_sampah) dan majalah diterima tidak
+      - apakah bank sampah menerima [besi bekas](objek_sampah)
+      - sampah elektronik bisa disetor tidak
+      - [styrofoam](objek_sampah) diterima di bank sampah tidak
+      - apa saja sampah yang tidak diterima bank sampah
+      - [kaleng susu](objek_sampah) bisa disetor tidak
+      - bank sampah terima [kertas hvs](objek_sampah) tidak
+      - [jerigen plastik](objek_sampah) bisa disetor tidak
+      - [bungkus mi instan](objek_sampah) bisa disetor tidak
+      - [pecahan kaca](objek_sampah) bisa disetor tidak
+      - [aki bekas](objek_sampah) bisa disetor tidak
+      - [obat kedaluwarsa](objek_sampah) bisa disetor tidak
+      - [tisu bekas](objek_sampah) bisa disetor tidak
+      - [sisa makanan](objek_sampah) bisa disetor tidak
+      - [kulit buah](objek_sampah) bisa disetor tidak
+      - [daun kering](objek_sampah) bisa disetor tidak
+      - [tutup botol](objek_sampah) bisa disetor tidak
+      - [majalah bekas](objek_sampah) bisa disetor tidak
+      - [tetra pak](objek_sampah) bisa disetor tidak
+      - [cangkang telur](objek_sampah) bisa disetor tidak
+      - [besi bekas](objek_sampah) bisa disetor tidak
+      - [ampas kopi](objek_sampah) bisa disetor tidak
+
+  - intent: harga_sampah
+    examples: |
+      - berapa harga [kardus](objek_sampah) bekas per kilo
+      - [botol plastik bening](objek_sampah) dihargai berapa per kilo sekarang
+      - daftar harga sampah terbaru berapa ya
+      - harga jual [kaleng aluminium](objek_sampah) per kilo berapa
+      - per kilo [kertas koran](objek_sampah) laku berapa di bank sampah
+      - berapa harga [minyak jelantah](objek_sampah) per liter
+      - harga [besi bekas](objek_sampah) per kilo berapa
+      - berapa nilai tukar [kardus](objek_sampah) per kilo
+      - [kaleng susu](objek_sampah) dihargai berapa
+      - harga [kertas hvs](objek_sampah) sekarang berapa
+      - berapa rupiah satu kilo [botol kaca](objek_sampah)
+      - harga [jerigen plastik](objek_sampah) bekas per kilo
+      - [buku bekas](objek_sampah) per kilo dihargai berapa
+      - info harga beli sampah di bank sampah
+      - harga [tutup botol](objek_sampah) per kilo berapa
+      - list harga sampah plastik terbaru
+      - harga [tetra pak](objek_sampah) per kilo berapa
+
+  - intent: jadwal_operasional
+    examples: |
+      - bank sampah buka hari apa saja
+      - jam berapa layanan penimbangan tutup
+      - besok bank sampah buka tidak ya
+      - jadwal setor dan penimbangan sampah hari apa
+      - jam operasional pelayanan nasabah kapan
+      - hari sabtu bank sampah buka jam berapa
+      - kapan jadwal penimbangan sampah berikutnya
+      - bank sampah libur hari minggu tidak
+      - jam buka bank sampah sampai jam berapa
+      - apakah bank sampah buka saat hari libur nasional
+      - setor sampah bisa hari apa saja
+      - pelayanan bank sampah mulai jam berapa
+      - kapan bisa setor sampah
+
+  - intent: lokasi_bank_sampah
+    examples: |
+      - alamat bank sampahnya di mana ya
+      - titik kumpul setor sampah sebelah mana
+      - lokasi penimbangan bank sampah ada di jalan apa
+      - di mana tempat menyetor sampah terpilah
+      - bank sampah ada di mana
+      - tempat setor sampah dekat sini di mana
+      - bisa kasih alamat lengkap bank sampah
+      - balai warga tempat penimbangan sebelah mana
+      - bagaimana cara ke lokasi bank sampah
+      - titik penimbangan sampah ada di sebelah mana
+
+  - intent: pendaftaran_nasabah
+    examples: |
+      - bagaimana cara daftar jadi nasabah
+      - syarat bikin buku tabungan sampah apa saja
+      - cara bergabung menjadi anggota bank sampah bagaimana
+      - apakah pendaftaran nasabah baru gratis
+      - apa saja persyaratan jadi nasabah bank sampah
+      - daftar nasabah perlu bawa apa saja
+      - apakah perlu ktp untuk daftar nasabah
+      - bisa daftar nasabah lewat online tidak
+      - saya mau menjadi nasabah baru
+      - bayar berapa untuk daftar jadi anggota bank sampah
+      - formulir pendaftaran nasabah di mana
+
+  - intent: cek_saldo
+    examples: |
+      - cara cek saldo tabungan sampah bagaimana
+      - berapa saldo saya sekarang
+      - uang hasil setor sampah saya sudah masuk belum
+      - bagaimana prosedur pencairan saldo tabungan
+      - tabungan sampah saya sekarang berapa
+      - cara melihat saldo tabungan sampah
+      - kapan saldo bisa dicairkan
+      - minimal saldo untuk pencairan berapa
+      - bagaimana cara tarik uang tabungan sampah
+      - saldo saya kok belum bertambah setelah setor
+      - bisa cek saldo lewat hp tidak
+      - mau cairkan saldo tabungan sampah
+
+  - intent: jenis_tempat_sampah
+    examples: |
+      - jenis jenis tempat sampah apa saja
+      - ada berapa macam tempat sampah
+      - warna tempat sampah apa saja dan fungsinya
+      - tong sampah warna hijau untuk sampah apa
+      - tempat sampah kuning buat apa
+      - tong sampah merah untuk buang apa
+      - tempat sampah biru isinya apa
+      - tong sampah abu abu untuk sampah apa
+      - apa arti warna warna tong sampah
+      - bedanya tempat sampah hijau kuning dan merah apa
+      - tempat sampah warna hitam untuk apa
+      - macam macam tong sampah berdasarkan warna
+      - sebutkan jenis tempat sampah terpilah
+      - kenapa tempat sampah warna beda beda
+      - tempat sampah ada warna apa saja
+
+  - intent: bantuan
+    examples: |
+      - apa saja yang bisa saya tanyakan
+      - kamu bisa bantu apa saja
+      - bot ini bisa melakukan apa saja
+      - fitur chatbot ini apa saja
+      - saya bingung mau tanya apa
+      - bantuan
+      - menu
+      - topik apa saja yang bisa ditanyakan
+      - contoh pertanyaan yang bisa saya ajukan
+      - kamu bisa jawab pertanyaan apa
+      - layanan apa saja yang tersedia di chatbot ini
+      - tolong tunjukkan daftar pertanyaan
+      - apa kemampuan kamu
+      - saya harus tanya apa ke kamu
+
+  - intent: cara_keluar
+    examples: |
+      - bagaimana cara keluar dari chatbot ini
+      - bagaimana cara mengakhiri percakapan
+      - cara keluar bagaimana
+      - bagaimana cara berhenti chat
+      - cara menutup chatbot ini bagaimana
+      - mau keluar cara bagaimana
+      - cara selesai ngobrol bagaimana
+      - perintah untuk keluar apa
+      - bagaimana menghentikan percakapan ini
+      - cara stop chatbot
+      - bagaimana cara selesai chatnya
+      - kalau mau selesai ketik apa
+
+  - lookup: objek_sampah
+    examples: |
+      - kardus mi instan
+      - kardus
+      - botol plastik bening
+      - botol plastik
+      - kantong plastik
+      - kaleng bekas
+      - kaleng sarden
+      - kaleng aluminium
+      - botol kaca
+      - kertas koran
+      - minyak jelantah
+      - sisa nasi
+      - sisa sayuran
+      - baterai bekas
+      - bungkus kopi sachet
+      - popok bekas
+      - baju bekas
+      - gelas plastik
+      - jerigen plastik
+      - tutup botol
+      - ember plastik
+      - sedotan plastik
+      - styrofoam
+      - bungkus mi instan
+      - kertas hvs
+      - buku bekas
+      - majalah bekas
+      - tetra pak
+      - besi bekas
+      - kaleng susu
+      - toples kaca
+      - pecahan kaca
+      - aki bekas
+      - lampu bekas
+      - obat kedaluwarsa
+      - barang elektronik
+      - tisu bekas
+      - masker bekas
+      - sisa makanan
+      - sisa buah
+      - kulit buah
+      - daun kering
+      - ampas kopi
+      - cangkang telur

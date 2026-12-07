@@ -1,0 +1,477 @@
+[
+  {
+    "text": "lampu bekas termasuk limbah b3 bukan",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "value": "lampu bekas",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 6,
+        "end": 11,
+        "confidence_entity": 0.9965803027153015,
+        "value": "bekas",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "pecahan kaca masuk kategori sampah apa",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "value": "pecahan kaca",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 8,
+        "end": 12,
+        "confidence_entity": 0.9995699524879456,
+        "value": "kaca",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "bagaimana cara bikin ecobrick dari bungkus plastik",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 35,
+        "end": 42,
+        "confidence_entity": 0.9787488579750061,
+        "value": "bungkus",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "pecahan kaca bisa disetor tidak",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "value": "pecahan kaca",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 8,
+        "end": 12,
+        "confidence_entity": 0.9989988207817078,
+        "value": "kaca",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "harga jerigen plastik bekas per kilo",
+    "entities": [
+      {
+        "start": 6,
+        "end": 21,
+        "value": "jerigen plastik",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 6,
+        "end": 27,
+        "confidence_entity": 0.9685615301132202,
+        "value": "jerigen plastik bekas",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "tutup botol harus dipisah dari botolnya tidak",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "value": "tutup botol",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 0,
+        "end": 11,
+        "confidence_entity": 0.9989681243896484,
+        "value": "tutup botol",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "objek_sampah",
+        "start": 31,
+        "end": 39,
+        "confidence_entity": 0.9252399206161499,
+        "value": "botolnya",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "sampah plastik dan kertas apa saja yang diterima",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 7,
+        "end": 14,
+        "confidence_entity": 0.8396466374397278,
+        "value": "plastik",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "objek_sampah",
+        "start": 19,
+        "end": 25,
+        "confidence_entity": 0.731000542640686,
+        "value": "kertas",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "bungkus mi instan bisa disetor tidak",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "value": "bungkus mi instan",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 0,
+        "end": 10,
+        "confidence_entity": 0.7417901158332825,
+        "value": "bungkus mi",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "sisa nasi dan sayuran masuk sampah organik bukan",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "value": "sisa nasi",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 0,
+        "end": 9,
+        "confidence_entity": 0.812226414680481,
+        "value": "sisa nasi",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "objek_sampah",
+        "start": 14,
+        "end": 21,
+        "confidence_entity": 0.9998413324356079,
+        "value": "sayuran",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "cara menyiapkan kaleng minuman biar bisa ditampung bagaimana",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 16,
+        "end": 22,
+        "confidence_entity": 0.9982485771179199,
+        "value": "kaleng",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "minyak jelantah bekas gorengan dibuang ke mana biar tidak mampet",
+    "entities": [
+      {
+        "start": 0,
+        "end": 15,
+        "value": "minyak jelantah",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 0,
+        "end": 21,
+        "confidence_entity": 0.9909992218017578,
+        "value": "minyak jelantah bekas",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "aku mau konsultasi tentang pengolahan sampah nih",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 0,
+        "end": 3,
+        "confidence_entity": 0.994958221912384,
+        "value": "aku",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "per kilo kertas koran laku berapa di bank sampah",
+    "entities": [
+      {
+        "start": 9,
+        "end": 21,
+        "value": "kertas koran",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 9,
+        "end": 15,
+        "confidence_entity": 0.9914685487747192,
+        "value": "kertas",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "jam berapa layanan penimbangan tutup",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 31,
+        "end": 36,
+        "confidence_entity": 0.9944907426834106,
+        "value": "tutup",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "sisa sayuran dapur enaknya diapain ya",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "value": "sisa sayuran",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 0,
+        "end": 4,
+        "confidence_entity": 0.9999264478683472,
+        "value": "sisa",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "cara bikin kompos dari daun kering bagaimana",
+    "entities": [
+      {
+        "start": 23,
+        "end": 34,
+        "value": "daun kering",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 28,
+        "end": 34,
+        "confidence_entity": 0.99638831615448,
+        "value": "kering",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "sampah elektronik bisa disetor tidak",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 7,
+        "end": 17,
+        "confidence_entity": 0.9991024732589722,
+        "value": "elektronik",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "harga jual kaleng aluminium per kilo berapa",
+    "entities": [
+      {
+        "start": 11,
+        "end": 27,
+        "value": "kaleng aluminium",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 11,
+        "end": 17,
+        "confidence_entity": 0.9955370426177979,
+        "value": "kaleng",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "list harga sampah plastik terbaru",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 0,
+        "end": 4,
+        "confidence_entity": 0.9824643731117249,
+        "value": "list",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "oke sudah jelas terima kasih",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 10,
+        "end": 15,
+        "confidence_entity": 0.49359095096588135,
+        "value": "jelas",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "majalah bekas masuk sampah apa",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "value": "majalah bekas",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 8,
+        "end": 13,
+        "confidence_entity": 0.9995719790458679,
+        "value": "bekas",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "label merek pada botol air mineral harus dilepas tidak",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 17,
+        "end": 22,
+        "confidence_entity": 0.7169872522354126,
+        "value": "botol",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "cara membuang lampu neon bekas yang aman",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 14,
+        "end": 19,
+        "confidence_entity": 0.900658369064331,
+        "value": "lampu",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "majalah bekas bisa disetor tidak",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "value": "majalah bekas",
+        "entity": "objek_sampah"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 8,
+        "end": 13,
+        "confidence_entity": 0.6031779050827026,
+        "value": "bekas",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "besok bank sampah buka tidak ya",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "objek_sampah",
+        "start": 0,
+        "end": 5,
+        "confidence_entity": 0.9894387125968933,
+        "value": "besok",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  }
+]

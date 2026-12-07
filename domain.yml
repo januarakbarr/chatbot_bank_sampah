@@ -1,0 +1,107 @@
+version: "3.1"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+
+intents:
+  - sapaan
+  - perpisahan
+  - cek_kategori_sampah
+  - panduan_cara_pilah
+  - edukasi_pengolahan
+  - tanya_jenis_sampah
+  - harga_sampah
+  - jadwal_operasional
+  - lokasi_bank_sampah
+  - pendaftaran_nasabah
+  - cek_saldo
+  - jenis_tempat_sampah
+  - bantuan
+  - cara_keluar
+  - nlu_fallback
+entities:
+  - objek_sampah
+
+responses:
+  utter_sapaan:
+    - text: "Halo! Selamat datang di Asisten Virtual Bank Sampah & Pemilah Sampah. Ada yang bisa saya bantu seputar pemilahan sampah atau layanan Bank Sampah? Ketik \"bantuan\" untuk melihat apa saja yang bisa ditanyakan."
+
+  utter_perpisahan:
+    - text: "Terima kasih telah berkontribusi menjaga kebersihan lingkungan! Sampai jumpa di penyetoran sampah berikutnya."
+
+  utter_panduan_cara_pilah:
+    - text: |
+        Berikut panduan menyiapkan sampah sebelum disetor:
+          1. Pastikan sampah dalam keadaan bersih dan kering (bilas sisa makanan/minuman).
+          2. Lepaskan label plastik dan tutup botol jika berbeda jenis bahan.
+          3. Pipihkan botol plastik dan lipat kardus agar hemat ruang penyimpanan.
+
+  utter_edukasi_pengolahan:
+    - text: |
+        Panduan pengelolaan limbah rumah tangga berdasarkan jenisnya:
+          - Sampah Organik (sisa sayur/buah): Dapat diolah menjadi kompos atau eco-enzyme.
+          - Minyak Jelantah: Saring dan simpan dalam botol tertutup untuk disetor ke titik pengumpulan.
+          - Limbah B3 (baterai/lampu): Pisahkan dalam wadah khusus dan jangan dicampur dengan sampah biasa.
+
+  utter_tanya_jenis_sampah:
+    - text: |
+        Bank Sampah menerima kategori sampah terpilah berikut:
+          1. Plastik (botol PET, gelas plastik bersih, jerigen).
+          2. Kertas & Karton (kardus, koran, buku bekas, kertas HVS).
+          3. Logam (kaleng minuman, kaleng sarden bersih, besi, aluminium).
+          4. Kaca (botol kaca utuh) serta minyak jelantah.
+          *Catatan: Sampah residu seperti popok, tisu, dan kemasan sachet berlapis belum dapat ditampung.
+
+  utter_jadwal_operasional:
+    - text: "Layanan operasional dan penimbangan Bank Sampah buka setiap hari Sabtu pukul 08.00 - 12.00 WIB (Hari Minggu dan libur nasional tutup)."
+
+  utter_lokasi_bank_sampah:
+    - text: "Titik kumpul dan penimbangan berlokasi di Balai Warga RW setempat (sebelah Posyandu). Silakan bawa sampah yang sudah dipilah sesuai kategori."
+
+  utter_pendaftaran_nasabah:
+    - text: |
+        Syarat pendaftaran nasabah baru (Gratis):
+          1. Fotokopi KTP atau Kartu Keluarga (KK).
+          2. Mengisi formulir registrasi di lokasi saat jam operasional.
+          3. Membawa setoran sampah terpilah pertama untuk pembuatan buku tabungan.
+
+  utter_cek_saldo:
+    - text: "Saldo tabungan sampah dicatat langsung oleh petugas pada buku tabungan nasabah setiap kali penimbangan. Untuk pengecekan digital, silakan tunjukkan Nomor ID Nasabah Anda kepada petugas."
+
+  utter_jenis_tempat_sampah:
+    - text: |
+        Tempat sampah terpilah umumnya dibedakan menjadi 5 warna:
+          - Hijau: sampah organik (sisa makanan, sisa sayur, daun kering, ampas kopi).
+          - Kuning: sampah anorganik (botol plastik, gelas plastik, kaleng, botol kaca).
+          - Biru: sampah kertas (kardus, koran, kertas HVS, buku bekas).
+          - Merah: limbah B3 (baterai, lampu, obat kedaluwarsa, barang elektronik).
+          - Abu-abu: sampah residu (popok, tisu, masker, bungkus sachet, styrofoam).
+          *Warna hitam tidak termasuk dalam pembagian ini. Jika menemukan tong hitam, ikuti label yang tertulis pada tong tersebut.
+          *Sampah anorganik dan kertas yang bersih sebaiknya disetor ke Bank Sampah, bukan dibuang.
+
+  utter_bantuan:
+    - text: |
+        Anda bisa menanyakan hal-hal berikut:
+          1. Kategori dan tempat buang sampah, contoh: "Kardus masuk sampah apa?"
+          2. Jenis dan warna tempat sampah, contoh: "Tong sampah kuning untuk apa?"
+          3. Cara memilah dan menyiapkan sampah, contoh: "Bagaimana cara membersihkan botol plastik?"
+          4. Cara mengolah sampah di rumah, contoh: "Sisa sayur bisa diolah jadi apa?"
+          5. Sampah yang diterima Bank Sampah, contoh: "Minyak jelantah bisa disetor tidak?"
+          6. Harga sampah, contoh: "Berapa harga botol plastik per kilo?"
+          7. Jadwal dan lokasi Bank Sampah, contoh: "Bank sampah buka hari apa?"
+          8. Pendaftaran nasabah dan saldo tabungan, contoh: "Bagaimana cara daftar jadi nasabah?"
+        Untuk mengakhiri percakapan, ucapkan "terima kasih" atau tanyakan "bagaimana cara keluar".
+
+  utter_cara_keluar:
+    - text: |
+        Untuk mengakhiri percakapan, cukup ucapkan "terima kasih" atau "dadah".
+        Jika Anda memakai terminal (rasa shell), ketik /stop atau tekan Ctrl+C untuk keluar dari program.
+
+  utter_fallback:
+    - text: "Maaf, saya belum memahami pertanyaan Anda. Saya hanya dapat membantu informasi seputar cara memilah sampah, jenis sampah, harga, jadwal, dan layanan Bank Sampah. Ketik \"bantuan\" untuk melihat contoh pertanyaan."
+
+actions:
+  - action_cek_kategori_sampah
+  - action_cek_harga_sampah
+  - action_tanya_jenis_sampah

@@ -1,0 +1,28 @@
+{
+  "objek_sampah": {
+    "precision": 0.9157894736842105,
+    "recall": 0.9456521739130435,
+    "f1-score": 0.9304812834224598,
+    "support": 184,
+    "confused_with": {}
+  },
+  "micro avg": {
+    "precision": 0.9157894736842105,
+    "recall": 0.9456521739130435,
+    "f1-score": 0.9304812834224598,
+    "support": 184
+  },
+  "macro avg": {
+    "precision": 0.9157894736842105,
+    "recall": 0.9456521739130435,
+    "f1-score": 0.9304812834224598,
+    "support": 184
+  },
+  "weighted avg": {
+    "precision": 0.9157894736842104,
+    "recall": 0.9456521739130435,
+    "f1-score": 0.9304812834224598,
+    "support": 184
+  },
+  "accuracy": 0.9798761609907121
+}

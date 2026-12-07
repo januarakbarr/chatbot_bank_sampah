@@ -1,0 +1,77 @@
+version: "3.1"
+
+rules:
+  - rule: Balas sapaan
+    steps:
+      - intent: sapaan
+      - action: utter_sapaan
+
+  - rule: Balas perpisahan
+    steps:
+      - intent: perpisahan
+      - action: utter_perpisahan
+
+  - rule: Panduan cara pilah
+    steps:
+      - intent: panduan_cara_pilah
+      - action: utter_panduan_cara_pilah
+
+  - rule: Edukasi pengolahan
+    steps:
+      - intent: edukasi_pengolahan
+      - action: utter_edukasi_pengolahan
+
+  - rule: Tanya jenis sampah
+    steps:
+      - intent: tanya_jenis_sampah
+      - action: action_tanya_jenis_sampah
+
+  - rule: Jadwal operasional
+    steps:
+      - intent: jadwal_operasional
+      - action: utter_jadwal_operasional
+
+  - rule: Lokasi bank sampah
+    steps:
+      - intent: lokasi_bank_sampah
+      - action: utter_lokasi_bank_sampah
+
+  - rule: Pendaftaran nasabah
+    steps:
+      - intent: pendaftaran_nasabah
+      - action: utter_pendaftaran_nasabah
+
+  - rule: Cek saldo
+    steps:
+      - intent: cek_saldo
+      - action: utter_cek_saldo
+
+  - rule: Cek kategori sampah dinamis
+    steps:
+      - intent: cek_kategori_sampah
+      - action: action_cek_kategori_sampah
+
+  - rule: Cek harga sampah dinamis
+    steps:
+      - intent: harga_sampah
+      - action: action_cek_harga_sampah
+
+  - rule: Jenis tempat sampah
+    steps:
+      - intent: jenis_tempat_sampah
+      - action: utter_jenis_tempat_sampah
+
+  - rule: Bantuan daftar pertanyaan
+    steps:
+      - intent: bantuan
+      - action: utter_bantuan
+
+  - rule: Cara keluar
+    steps:
+      - intent: cara_keluar
+      - action: utter_cara_keluar
+
+  - rule: Fallback saat confidence rendah
+    steps:
+      - intent: nlu_fallback
+      - action: utter_fallback

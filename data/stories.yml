@@ -1,0 +1,31 @@
+version: "3.1"
+
+stories:
+  - story: alur sapaan dan tanya kategori sampah
+    steps:
+      - intent: sapaan
+      - action: utter_sapaan
+      - intent: cek_kategori_sampah
+      - action: action_cek_kategori_sampah
+      - intent: perpisahan
+      - action: utter_perpisahan
+
+  - story: alur tanya harga dan jadwal operasional
+    steps:
+      - intent: harga_sampah
+      - action: action_cek_harga_sampah
+      - intent: jadwal_operasional
+      - action: utter_jadwal_operasional
+
+  - story: alur bantuan lalu tanya tempat sampah
+    steps:
+      - intent: sapaan
+      - action: utter_sapaan
+      - intent: bantuan
+      - action: utter_bantuan
+      - intent: jenis_tempat_sampah
+      - action: utter_jenis_tempat_sampah
+      - intent: cek_kategori_sampah
+      - action: action_cek_kategori_sampah
+      - intent: cara_keluar
+      - action: utter_cara_keluar
